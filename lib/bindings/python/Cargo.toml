@@ -182,4 +182,4 @@ strip = false
 # TODO(hy4): drop this patch and pin the released dynamo-parsers-v2 once
 # ai-dynamo/frontend-crates#554 merges and publishes.
 [patch.crates-io]
-dynamo-parsers-v2 = { git = "https://github.com/ai-dynamo/frontend-crates", rev = "e89fe1d59409116c6e20bbee4bbc9afd7e7bd5d3" }
+dynamo-parsers-v2 = { git = "https://github.com/ai-dynamo/frontend-crates", rev = "5cf76c75d71d0bf89c3f5038c741ee660f08ad8d" }
